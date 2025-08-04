@@ -1,0 +1,29 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Log files
+*.log
+logs.txt
+
+# Docker-related
+*.pid
+
+# Ignore local editor settings
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# npm debug logs
+npm-debug.log*
+
+# Build / output folders (if any in future)
+dist/
+build/
+
+# Testing or coverage reports
+coverage/
