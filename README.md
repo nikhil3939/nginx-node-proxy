@@ -103,10 +103,3 @@ Once everything is up and running:
 GitHub: [nikhil3939](https://github.com/nikhil3939)  
 LinkedIn: [Nikhil B on LinkedIn](https://www.linkedin.com/in/nikhil-b-23b89327a)
 
----
-
-## 📌 Note
-
-This is a foundational DevOps task to understand container networking and reverse proxy configurations using Nginx. Ideal for CI/CD pipelines and scalable architectures.
-
----
